@@ -37,7 +37,7 @@ function mostrarRanking(idContenedor, claveLS) {
   // Encabezados de la tabla
   let thead = document.createElement("thead");
   let headerRow = document.createElement("tr");
-  let headers = ["Pos", "Apodo", "País", "Color", "Puntos", "Tiempo (s)", "Fecha", "Hora"];
+  let headers = ["Pos", "Apodo", "País", "Color", "Puntos", "Fecha", "Hora"];
   
   headers.forEach(text => {
     let th = document.createElement("th");
@@ -67,7 +67,6 @@ function mostrarRanking(idContenedor, claveLS) {
       jugador.pais,      // País
       jugador.color || "rojo", // Color del hacha
       jugador.puntos,    // Puntaje
-      jugador.tiempo,    // Tiempo sobrevivido
       jugador.fecha,     // Fecha de juego
       jugador.hora       // Hora de juego
     ];
