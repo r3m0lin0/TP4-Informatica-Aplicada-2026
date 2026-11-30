@@ -14,7 +14,7 @@ body {
 /* centra */
 body > main {
     display: flex;
-    flex-firection: column;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
