@@ -1,13 +1,30 @@
 /* Estilos generales */
 body {
+    display: flex;
+    flex-direction: column;
     align-items: center;
+    justify-content: center;
+    min-height: 100vh;
     margin: 0;
     padding: 0;
     font-family: 'Titillium Web', sans-serif;
     background: #46220f;
 }
 
-Contenedor principal */
+/* Centra el canvas de p5.js en juego.html */
+body > main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+canvas {
+    display: block;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    border-radius: 8px;
+}
+
+/* Contenedor principal */
 #contenedor {
     max-width: 1200px;
     margin: 0 auto;
@@ -33,7 +50,7 @@ Contenedor principal */
     top: 0;
     transform: translateX(-50%);
     width: min(70vw, 420px);
-    height: 1500px;
+    height: 150px;
     background: url('../img/tronco.png') center/contain no-repeat;
     filter: drop-shadow(0 10px 14px rgba(0,0,0,0.25));
     z-index: 0;
