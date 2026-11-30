@@ -32,11 +32,23 @@ canvas {
 
 /* Contenedor principal */
 #contenedor {
-    max-width: 1200px;
-    margin: 0 auto;
+    width: 92%;
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 20px;
+    box-sizing: border-box;
     background: rgba(255, 255, 255, 0.12);
-    min-height: 100vh;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 16px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+#contenedor header h1 {
+    text-align: center;
+    color: #f3d7a0;
+    font-family: 'MedievalSharp', 'Georgia', serif;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    text-shadow: 2px 2px 0 #1d1d1d;
+    margin: 0 0 12px;
 }
 
 /* Header y Nav */
@@ -127,7 +139,12 @@ nav a:hover {
 }
 
 .btn-borrar {
-    color: rgb(221, 74, 74);
+    background-color: #c0392b;
+    color: white;
+}
+
+.btn-borrar:hover {
+    background-color: #e74c3c;
 }
 
 .acciones-home {
@@ -186,22 +203,27 @@ nav a:hover {
 table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 20px;
+    margin-top: 15px;
 }
 
 th, td {
-    padding: 12px;
+    padding: 10px 12px;
     text-align: left;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 th {
-    background-color: #0D405C;
-    color: white;
+    background-color: #2b1408;
+    color: #f3d7a0;
+    border-bottom: 2px solid #5c3018;
 }
 
 tr:nth-child(even) {
-    background-color: #f2f2f2;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+tr:hover {
+    background-color: rgba(255, 255, 255, 0.12);
 }
 
 .columnas5 {
