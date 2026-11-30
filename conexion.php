@@ -3,7 +3,7 @@
 // Si da "Access denied", probá cambiar $password a "" (vacío).
 $servername = "localhost";
 $username   = "root";
-$password   = "r";
+$password   = "";
 $dbname     = "tp4_puntajes";
 
 $conn = mysqli_connect($servername, $username, $password, $dbname);
