@@ -21,7 +21,7 @@ Contenedor principal */
     position: relative;
     background: transparent;
     color: #f7e6c6;
-    padding: 24px 20px 10px;
+    padding: 10px 20px 5px;
     text-align: center;
     overflow: visible;
 }
@@ -33,7 +33,7 @@ Contenedor principal */
     top: 0;
     transform: translateX(-50%);
     width: min(70vw, 420px);
-    height: 220px;
+    height: 1500px;
     background: url('../img/tronco.png') center/contain no-repeat;
     filter: drop-shadow(0 10px 14px rgba(0,0,0,0.25));
     z-index: 0;
@@ -42,7 +42,7 @@ Contenedor principal */
 .header-inicio h1 {
     position: relative;
     z-index: 1;
-    margin: 120px 0 0;
+    margin: 65px 0 0;
     font-family: 'MedievalSharp', 'Georgia', serif;
     font-size: clamp(2.2rem, 4vw, 4rem);
     line-height: 1.1;
@@ -187,12 +187,12 @@ tr:nth-child(even) {
 .columnas5 {
     position: relative;
     z-index: 1;
-    padding: 28px 24px 30px;
+    padding: 15px 20px 18px;
     text-align: center;
     background: rgba(17, 22, 14, 0.42);
     color: #f4f1e8;
     border-radius: 16px;
-    margin: 16px auto 0;
+    margin: 8px auto 0;
     max-width: 700px;
     backdrop-filter: blur(1px);
 }
@@ -210,4 +210,5 @@ tr:nth-child(even) {
 .columnas5 p {
     font-size: 1.05rem;
     line-height: 1.6;
+    margin: 0 0 10px;
 }
