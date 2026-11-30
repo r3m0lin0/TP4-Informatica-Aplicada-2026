@@ -21,7 +21,7 @@
             <img src="img/instrucciones.png" alt="Instrucciones" style="width: 350px; height: auto;">
 
             <div class="acciones-home"> 
-                <a href="juego.html"><button class="btn-comenzar">COMENZAR A JUGAR</button></a>
+                <a href="juego.html"><button class="btn-jugar">COMENZAR A JUGAR</button></a>
                 <button id="btn-cambiar-usuario" class="btn-ranking">CAMBIAR DE USUARIO</button>
                 <a href="ranking.php"><button class="btn-ranking">VER RANKING</button></a>
                 <button id="btn-audio-toggle" class="btn-toggle" type="button">Audio: ON</button>
@@ -43,12 +43,7 @@
         document.getElementById('btn-cambiar-usuario').addEventListener('click', function() {
             localStorage.removeItem('jugadorActualLeñador');
             window.location.href = 'juego.html';
-        });
-
-document.getElementById('btn-comenzar').addEventListener('click', function() {
-    localStorage.removeItem('jugadorActualLeñador');
-});
-        
+        });    
     </script>
 </body>
 </html>
