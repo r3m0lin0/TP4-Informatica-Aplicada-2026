@@ -9,10 +9,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['borrar_todo'])) {
     exit;
 }
 
-// Mejores puntajes primero; si empatan, gana el que tardó menos
-$result = mysqli_query($conn, "SELECT nombre_jugador, pais, color, puntaje, tiempo_seg, fecha
+// Mejores puntajes primero
+$result = mysqli_query($conn, "SELECT nombre_jugador, pais, color, puntaje, fecha
                                FROM puntajes
-                               ORDER BY puntaje DESC, tiempo_seg ASC
+                               ORDER BY puntaje DESC
                                LIMIT 50");
 $cantidad = mysqli_num_rows($result);
 
@@ -24,6 +24,9 @@ $colorTexto = ['verde' => '#2ecc71', 'amarillo' => '#f1c40f', 'rojo' => '#e74c3c
 <head>
     <meta charset="UTF-8">
     <title>Ranking - Leñador</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
@@ -45,7 +48,7 @@ $colorTexto = ['verde' => '#2ecc71', 'amarillo' => '#f1c40f', 'rojo' => '#e74c3c
                 <table>
                     <thead>
                         <tr>
-                            <th>Pos</th><th>Apodo</th><th>País</th><th>Color</th><th>Puntos</th><th>Tiempo (s)</th><th>Fecha</th><th>Hora</th>
+                            <th>Pos</th><th>Apodo</th><th>País</th><th>Color</th><th>Puntos</th><th>Fecha</th><th>Hora</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -62,7 +65,6 @@ $colorTexto = ['verde' => '#2ecc71', 'amarillo' => '#f1c40f', 'rojo' => '#e74c3c
                             <td><?php echo htmlspecialchars($fila['pais']); ?></td>
                             <td style="color:<?php echo $hex; ?>; font-weight:700;"><?php echo htmlspecialchars($fila['color']); ?></td>
                             <td><?php echo (int)$fila['puntaje']; ?></td>
-                            <td><?php echo (int)$fila['tiempo_seg']; ?></td>
                             <td><?php echo date('d/m/Y', $momento); ?></td>
                             <td><?php echo date('H:i:s', $momento); ?></td>
                         </tr>
